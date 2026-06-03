@@ -1,32 +1,29 @@
-# Useful Scripts
+# Hermes
+**Depones Labs | The Messenger & The Mechanism**
 
-# Depones Labs | Utility Scripts & Tools
+This repository acts as a central hub and automation forge for various CLI tools, scripts, and system utilities. Named after Hermes—the facilitator who effortlessly crosses boundaries—this collection is designed to automate daily chores, speed up repetitive tasks, and bridge communication across different software architectures.
 
-This repository acts as a central hub for various automation scripts, CLI tools, and system utilities.
+The content is continuously updated as new tools are forged and integrated over time.
 
-This repository hosts various scripts and tools I've written to automate daily chores, speed up repetitive tasks, and improve workflows.
-
-The content will be updated as new tools are added over time.
-
-## 📂 Script List
-
-| Script Name | Description | Language / Stack |
-| :--- | :--- | :--- |
-| **[autosubsync](./autosubsync)** | A wrapper for the `ffsubsync` library that performs batch automatic subtitle synchronization for all videos in a given directory. | Python, FFmpeg |
 ---
 
-## 🚀 General Installation
+## The Tool List
 
-To clone this repository to your local machine:
+| Tool Name | Description | Language / Stack |
+| :--- | :--- | :--- |
+| **[autosubsync](./autosubsync)** | A wrapper for the `ffsubsync` library that performs batch automatic subtitle synchronization for all videos in a given directory. | Python, FFmpeg |
+| **[uml-generator](./tools)** | An automated documentation toolchain and REST API that extracts Abstract Syntax Trees (AST) and serves sanitized Mermaid.js diagrams over the network. | Python, FastAPI, Pyreverse |
+
+---
+
+## General Installation
+
+To clone this repository and its toolsets to your local machine or server:
 
 ```bash
-git clone https://github.com/DeponesLabs/Useful-Scripts
-cd useful-scripts
+git clone [https://github.com/DeponesLabs/Hermes.git](https://github.com/DeponesLabs/Hermes.git)
+cd Hermes
 
-```
+## License
 
-*Note: Each tool resides in its own directory to maintain isolation. Please refer to specific documentation within subdirectories for advanced configurations.*
-
-## 📄 License
-
-MIT License - Copyright © 2024 Depones Labs
+MIT License - Copyright © 2024-2026 Depones Labs
