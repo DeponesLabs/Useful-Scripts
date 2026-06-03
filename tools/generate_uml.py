@@ -15,6 +15,10 @@ import subprocess
 import argparse
 from pathlib import Path
 
+# Patch Windows stdout for UTF-8 encoding
+if hasattr(sys.stdout, 'reconfigure'):
+    sys.stdout.reconfigure(encoding='utf-8')
+
 def parse_arguments():
     """Sets up argparse for command line flags and options."""
     parser = argparse.ArgumentParser(
