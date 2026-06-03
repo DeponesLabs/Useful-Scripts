@@ -48,13 +48,6 @@ def parse_arguments():
     parser.add_argument(
         "-f", "--file-format",
         default="mmd",
-        choices=["mmd", "png", "jpg", "gif", "bmp"],
-        help="Output file format. (Default: mmd)"
-    )
-    
-    parser.add_argument(
-        "-f", "--file-format",
-        default="mmd",
         choices=["mmd", "puml", "dot", "png", "jpg", "gif", "bmp"],
         help="Output file format. (Default: mmd)"
     )
